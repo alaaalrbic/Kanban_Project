@@ -1,0 +1,22 @@
+# Agent config and logs
+.agent/
+.agents/
+
+# Dependency and build folders
+node_modules/
+.next/
+out/
+build/
+
+# IDE configurations
+.idea/
+.vscode/
+
+# Local environment files
+.env*.local
+
+# System/log files
+*.log
+*.png
+.DS_Store
+Thumbs.db
